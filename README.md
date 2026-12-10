@@ -4,7 +4,7 @@
 
 Everything runs **100% client-side in your browser**—no software installation is required, and any `.h5` granules or polygons you load stay strictly on your own computer.
 
-👉 **Launch the live app:** [https://woutersbert.github.io/watta-photon-explorer/][(https://woutersbert.github.io/watta-photon-explorer/](https://github.com/woutersbert/watta-photon-explorer/blob/main/index.html))
+👉 **Launch the live app:** [https://woutersbert.github.io/watta-photon-explorer/](https://woutersbert.github.io/watta-photon-explorer/index.html)
 
 ---
 
