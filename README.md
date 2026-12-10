@@ -1,12 +1,12 @@
 # WATTA Photon Explorer — Local Development Guide
 
-This document provides everything needed to run, debug, and extend **WATTA Photon Explorer** (`explorer/watta_photon_explorer.html`) locally in Visual Studio Code.
+This document provides everything needed to run, debug, and extend **WATTA Photon Explorer** locally in Visual Studio Code.
 
 ## 1. Project Overview
 
 WATTA Photon Explorer is a self-contained, client-side web application for inspecting ICESat-2 ATL03 (Global Geolocated Photon Data) and ATL06 (Land Ice Height) HDF5 granules, discovering granules via NASA CMR, exporting cropped download scripts, and overlaying closest-in-time Sentinel-2 / Landsat optical imagery on the ground track map.
 
-- **Current Format**: Single-file HTML application (`watta_photon_explorer.html`) with zero build step.
+- **Current Format**: Single-file HTML application with zero build step.
 - **Core Stack (loaded via CDN)**:
   - **UI Styling**: Tailwind CSS (CDN) + Inter & JetBrains Mono fonts.
   - **Maps & Drawing**: Leaflet 1.9.4 + Leaflet.draw 1.0.4 (using keyless Esri World Imagery, Esri World Light Gray, and OpenStreetMap tiles).
