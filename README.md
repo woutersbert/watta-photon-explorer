@@ -31,7 +31,7 @@ Everything runs **100% client-side in your browser**—no software installation 
 
 ## Quick Start
 
-1. Open [WATTA Photon Explorer](https://woutersbert.github.io/watta-photon-explorer/index.hmtl) in a modern desktop browser (Chrome, Edge, Firefox, or Safari).
+1. Open [WATTA Photon Explorer](https://woutersbert.github.io/watta-photon-explorer/index.html) in a modern desktop browser (Chrome, Edge, Firefox, or Safari).
 2. **To inspect local data**: Click **Load ATL03 .h5** (or drag and drop one or more `.h5` files anywhere on the page). Add additional `.h5` files at any time to compare them in Latitude mode, and optionally load matching **ATL06 .h5** files for elevation reference.
 3. **To find new data**: Switch to the **Granule Search (CMR)** tab, draw or upload your AOI polygon, choose a date range, and click **Search NASA CMR**. Use the **Optical Imagery** bar above the map to overlay Sentinel-2 or Landsat scenes near any date of interest.
 
